@@ -2,4 +2,4 @@
 
 ## Setup
 
-See https://github.com/jcosentino11/devbox-vscode-template#readme
+See https://github.com/jcosentino11/devbox-vscode#readme
